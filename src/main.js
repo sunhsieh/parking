@@ -244,7 +244,7 @@ class HKParkingGame {
     if (!topHud || !mirrors) return;
     const hudBottom = Math.ceil(topHud.getBoundingClientRect().bottom);
     mirrors.style.top = `${hudBottom + 8}px`;
-    const mirrorsH = this.showMirrors ? 124 : 0;
+    const mirrorsH = this.showMirrors ? Math.ceil(mirrors.getBoundingClientRect().height) : 0;
     if (lookBar) {
       lookBar.style.top = `${hudBottom + mirrorsH + 10}px`;
     }

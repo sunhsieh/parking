@@ -1040,8 +1040,162 @@ body.review-mode #mirrors-overlay {
   }
 }
 
-@media (max-width: 760px) {
-  .cockpit-center { display: none; }
-  .mirror-frame { width: 136px; height: 82px; }
+@media (max-width: 760px), (max-height: 520px) and (max-width: 1000px) {
+  #top-hud {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    min-height: 40px;
+    padding: 4px 6px;
+    gap: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hud-left, .hud-right, .btn-group {
+    flex-wrap: nowrap;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .brand-badge > div,
+  #instructor-panel,
+  #btn-help,
+  #btn-sound {
+    display: none;
+  }
+  .l-plate {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+  .hud-btn {
+    padding: 4px 7px;
+    font-size: 11px;
+  }
+
+  #mirrors-overlay {
+    height: 62px;
+    padding: 0 6px;
+    gap: 6px;
+  }
+  .mirror-frame,
+  .mirror-center {
+    flex: 1;
+    width: auto;
+    height: 58px;
+    border-width: 2px;
+    border-radius: 8px;
+  }
+  .mirror-center {
+    flex: 1.15;
+  }
+  .mirror-label,
+  .mirror-controls {
+    display: none;
+  }
+
+  #cockpit-look-bar {
+    max-width: calc(100vw - 12px);
+    overflow-x: auto;
+    padding: 3px 8px;
+    gap: 4px;
+    font-size: 11px;
+  }
+  .look-btn {
+    padding: 2px 7px;
+    font-size: 11px;
+  }
+  .look-hint,
+  #cockpit-look-bar > span:first-child {
+    display: none;
+  }
+
+  #parking-status-card {
+    bottom: 122px;
+    min-width: 0;
+    width: calc(100vw - 20px);
+    padding: 7px 10px;
+  }
+  .status-title { font-size: 12px; margin-bottom: 4px; }
+  .metric-pill { font-size: 10px; padding: 2px 6px; }
+  .status-sub { font-size: 10px; }
+
+  #bottom-hud {
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  }
+  .cockpit-center,
+  .radar-card,
+  .pedal small,
+  .shifter-title,
+  .gear-btn small,
+  .steer-bar-track,
+  #btn-handbrake {
+    display: none;
+  }
+  .cockpit-left, .cockpit-right {
+    gap: 6px;
+    align-items: flex-end;
+  }
+  .pedals-box {
+    padding: 5px;
+    gap: 5px;
+    border-radius: 10px;
+  }
+  .pedal, .gas-pedal {
+    width: 48px;
+    height: 68px;
+  }
+  .pedal-name {
+    font-size: 12px;
+  }
+  .cockpit-right {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 5px;
+  }
+  .shifter-box {
+    min-width: 0;
+    padding: 4px;
+    border-radius: 10px;
+  }
+  .gear-slots {
+    flex-direction: row;
+    gap: 3px;
+  }
+  .gear-btn {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  .steering-box {
+    width: 112px;
+    padding: 5px 7px;
+    border-radius: 10px;
+  }
+  .steer-header {
+    font-size: 10px;
+    margin-bottom: 2px;
+  }
+  #steering-wheel-area {
+    width: 82px;
+    height: 82px;
+  }
+
+  .result-overlay {
+    top: auto;
+    bottom: 8px;
+    left: 8px;
+    right: 8px;
+    transform: none;
+    max-width: none;
+    width: auto;
+  }
+  .result-overlay .result-card {
+    padding: 12px;
+  }
+  .result-badge { font-size: 26px; margin-bottom: 2px; }
+  .result-card p { font-size: 12px; margin: 4px 0 8px; }
+  .result-stats { gap: 5px; }
+  .stat-box { padding: 6px; }
+  .stat-box strong { font-size: 13px; }
+  .result-inspect-row { margin-top: 8px; font-size: 11px; flex-wrap: wrap; }
+  .modal-footer { margin-top: 10px; justify-content: center; gap: 6px; }
+
   .help-grid { grid-template-columns: 1fr; }
 }
